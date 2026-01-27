@@ -1,6 +1,3 @@
-# Maze Generator and Solver using Dijkstra's and A* Algorithms
-
-This project generates a random maze and finds the shortest path from a start to an end point using Dijkstra's algorithm. The entire process is visualized in real-time using Pygame.
 
 ## Features
 
