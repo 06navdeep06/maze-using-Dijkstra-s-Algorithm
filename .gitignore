@@ -11,3 +11,6 @@ venv/
 # IDE and editor files
 .vscode/
 .idea/
+
+# Tests
+.pytest_cache/
